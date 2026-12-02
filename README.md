@@ -26,6 +26,13 @@ I build independent checkers for Lean 4 proofs, so a proof doesn't have to be tr
 [lean-aes](https://github.com/keithadler/lean-aes) ·
 [lean-restic](https://github.com/keithadler/lean-restic)
 
+#### Found by verification
+
+- **HTTP request smuggling material** in Python's h11: diverges from a proved RFC 9112 reference on 5 of 21 vectors ([lean-http1](https://github.com/keithadler/lean-http1)).
+- **Spreadsheet libraries**: three crashes in calamine, a non-terminating input and silent sheet loss in openpyxl ([xlsx-lean](https://github.com/keithadler/xlsx-lean)).
+- **A published paper**: contradictory requirements in Theorem 80 of arXiv:2608.25512, with a corrigendum ([cordis-formalization](https://github.com/keithadler/cordis-formalization)).
+- **Mathlib**: seven pull requests merged, mostly lemmas whose statements didn't match their names.
+
 #### Instruments and old machines
 
 [Nuked-MT32](https://github.com/keithadler/Nuked-MT32) (Roland MT-32 from the silicon up) ·
@@ -39,3 +46,5 @@ I build independent checkers for Lean 4 proofs, so a proof doesn't have to be tr
 [lazarus-ap](https://github.com/keithadler/lazarus-ap) (the Space Shuttle's flight computer)
 
 Free Mac apps that each do one thing: **[keithadler.github.io](https://keithadler.github.io)**
+
+[LinkedIn](https://www.linkedin.com/in/keithadler1) · [X @keithadler](https://x.com/keithadler)
