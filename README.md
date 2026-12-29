@@ -68,3 +68,5 @@ I also build synthesizers and write software for old machines, from the [Roland 
 [lazarus-ap](https://github.com/keithadler/lazarus-ap) (the Space Shuttle's flight computer)
 
 </details>
+
+<sub>Profile text and banner © 2026 Keith Adler, [CC BY 4.0](LICENSE). Each linked project has its own license.</sub>
