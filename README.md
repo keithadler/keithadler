@@ -13,6 +13,12 @@
 | **[LeanViz](https://github.com/keithadler/leanviz)** | Pick a theorem in Mathlib and trace its dependencies down to the axioms. |
 | **[Heartgrid](https://github.com/keithadler/heartgrid)** | Play a puzzle game where Lean proves the shortest solution length for every room. |
 
+## Security and compliance
+
+**How do you know a system follows your policy?** One way I approach security and compliance is to turn written rules into checks that run every time software changes.
+
+My tool [frostagent](https://github.com/keithadler/frostagent) compares what an AI agent’s tools can do with what its policy allows. It flags capabilities the policy doesn’t explicitly permit. It can also fail a build if a tool’s description or schema changes after review.
+
 ## What a second check can catch
 
 A single malformed row number could keep a spreadsheet reader busy for days. My [spreadsheet verification work](https://github.com/keithadler/xlsx-lean) led to a fix in Excelize. In [certificate validation](https://github.com/keithadler/lean-x509), I compared 12 libraries on 28 certificates with one flaw each. Go updated its X.509 implementation after my report.
